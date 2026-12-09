@@ -1,5 +1,5 @@
 # Specify which version of the alpine distribution to use.
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 
 # Start with the prerequisite parent image for the selected distribution.
 FROM alpine:${ALPINE_VERSION}
